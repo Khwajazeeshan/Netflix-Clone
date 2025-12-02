@@ -112,8 +112,8 @@ Netflix-Clone/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Khwajazeeshan/Netflix-Clone--Front-End.git
-   cd Netflix-Clone--Front-End
+   git clone https://github.com/Khwajazeeshan/Netflix-Clone.git
+   cd Netflix-Clone
    ```
 
 2. **Open the project**
