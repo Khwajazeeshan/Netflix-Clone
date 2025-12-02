@@ -1,0 +1,627 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    overflow-x: hidden;
+    font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    height: auto;
+    overflow-x: hidden;
+}
+
+/* Hero Section - First Box */
+.cont-one {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shadow-box {
+    width: 100%;
+    height: 100%;
+    background-image: url(assets/images/background\ img.jpg);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+.shadow-box::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+.first-box {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-bar {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo img {
+    width: 150px;
+    height: auto;
+}
+
+.sign-in button {
+    padding: 7px 17px;
+    background-color: #e50914;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.sign-in button:hover {
+    background-color: #c11119;
+}
+
+.sign-in button a {
+    color: white;
+    text-decoration: none;
+}
+
+.first-one {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    gap: 20px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.first-one .p1 h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: clamp(32px, 6vw, 64px);
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.first-one .p2 h3 {
+    color: #ffffff;
+    margin: 0;
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 400;
+}
+
+.first-one .p3 h5 {
+    color: #ffffff;
+    margin: 0;
+    font-size: clamp(16px, 2.5vw, 20px);
+    font-weight: 400;
+}
+
+.email-section {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.email {
+    flex: 1;
+    min-width: 250px;
+}
+
+.email input {
+    width: 100%;
+    height: 56px;
+    padding: 16px;
+    background-color: rgba(22, 22, 22, 0.7);
+    border: 1px solid rgba(128, 128, 128, 0.7);
+    border-radius: 4px;
+    color: #ffffff;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.email input:focus {
+    outline: none;
+    border-color: #ffffff;
+}
+
+.email input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.start-btn button {
+    padding: 16px 24px;
+    background-color: #e50914;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+    height: 56px;
+}
+
+.start-btn button:hover {
+    background-color: #c11119;
+}
+
+/* Trending Section - Second Box */
+.cont-two {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    padding: 60px 0;
+}
+
+.shadow-box-2 {
+    width: 100%;
+    height: 100%;
+    background-image: url(assets/images/backgroun\ img-2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0.15;
+}
+
+.second-box {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+.data {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.data-sec {
+    width: 100%;
+    max-width: 1400px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.country select,
+.Movie select {
+    background-color: rgba(22, 22, 22, 0.8);
+    color: #ffffff;
+    padding: 12px 40px 12px 16px;
+    border: 1px solid rgba(128, 128, 128, 0.7);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: border-color 0.3s ease;
+}
+
+.country select:hover,
+.Movie select:hover {
+    border-color: #ffffff;
+}
+
+.sec-p {
+    width: 100%;
+    padding: 40px 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sec-h3 {
+    width: 100%;
+    max-width: 1400px;
+}
+
+.sec-h3 h3 {
+    color: #ffffff;
+    font-size: clamp(24px, 4vw, 32px);
+    font-weight: 700;
+    margin: 0;
+}
+
+.albums-section {
+    width: 100%;
+    padding: 0 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.albums {
+    width: 100%;
+    max-width: 1400px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px 0;
+    scroll-behavior: smooth;
+}
+
+.albums::-webkit-scrollbar {
+    height: 8px;
+}
+
+.albums::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.albums::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+.albums::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.alb-one {
+    flex: 0 0 auto;
+    width: 200px;
+    transition: transform 0.3s ease;
+}
+
+.alb-one:hover {
+    transform: scale(1.05);
+}
+
+.alb-one img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* FAQ Section - Third Box */
+.cont-three {
+    width: 100%;
+    padding: 70px 20px;
+    background-color: #000000;
+}
+
+.third-box {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.ask-q1 {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.ask-q2 p {
+    color: #ffffff;
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 900;
+    text-align: center;
+    margin: 0;
+}
+
+.questions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.question {
+    width: 100%;
+    background-color: #2d2d2d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.question:hover {
+    background-color: #414141;
+}
+
+.que {
+    color: #ffffff;
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 400;
+    flex: 1;
+    padding-right: 20px;
+}
+
+.answer {
+    width: 100%;
+    background-color: #2d2d2d;
+    color: #ffffff;
+    font-size: clamp(16px, 2.5vw, 24px);
+    font-weight: 400;
+    padding: 24px;
+    margin-top: -8px;
+    display: none;
+    line-height: 1.6;
+}
+
+.svg img {
+    width: 36px;
+    height: 36px;
+    transition: transform 0.3s ease;
+    filter: brightness(0) invert(1);
+}
+
+.rotate {
+    transform: rotate(45deg);
+}
+
+/* Separation Line */
+.sepration {
+    width: 100%;
+    height: 8px;
+    background-color: #222222;
+}
+
+/* Footer - Fourth Box */
+.cont-four {
+    width: 100%;
+    padding: 70px 20px 30px;
+    background-color: #000000;
+}
+
+.fourth-box {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.first {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.first-one-box p a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.first-one-box p a:hover {
+    text-decoration: underline;
+}
+
+.second {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.sec-one {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.sec-one div a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.sec-one div a:hover {
+    text-decoration: underline;
+}
+
+.third {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.third-one select {
+    padding: 12px 40px 12px 16px;
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid rgba(128, 128, 128, 0.7);
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 950px) {
+    .nav-bar {
+        padding: 15px 30px;
+    }
+
+    .nav-logo img {
+        width: 120px;
+    }
+
+    .alb-one {
+        width: 180px;
+    }
+
+    .alb-one img {
+        height: 270px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .nav-bar {
+        padding: 15px 20px;
+    }
+
+    .nav-logo img {
+        width: 100px;
+    }
+
+    .sign-in button {
+        padding: 6px 14px;
+        font-size: 14px;
+    }
+
+    .first-one {
+        padding: 30px 15px;
+    }
+
+    .email-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .email {
+        width: 100%;
+    }
+
+    .start-btn {
+        width: 100%;
+    }
+
+    .start-btn button {
+        width: 100%;
+    }
+
+    .alb-one {
+        width: 160px;
+    }
+
+    .alb-one img {
+        height: 240px;
+    }
+
+    .question {
+        padding: 20px;
+    }
+
+    .svg img {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .nav-logo img {
+        width: 85px;
+    }
+
+    .sign-in button {
+        padding: 5px 12px;
+        font-size: 13px;
+    }
+
+    .first-one {
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .cont-two {
+        padding: 40px 0;
+    }
+
+    .data-sec {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .alb-one {
+        width: 140px;
+    }
+
+    .alb-one img {
+        height: 210px;
+    }
+
+    .cont-three {
+        padding: 50px 15px;
+    }
+
+    .question {
+        padding: 18px;
+    }
+
+    .que {
+        font-size: 16px;
+    }
+
+    .answer {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    .svg img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .sec-one {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cont-four {
+        padding: 50px 15px 20px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .alb-one {
+        width: 130px;
+    }
+
+    .alb-one img {
+        height: 195px;
+    }
+
+    .sec-one {
+        grid-template-columns: 1fr;
+    }
+}
